@@ -51,5 +51,10 @@ packages = ["src/metis_benchmark"]
 line-length = 100
 src = ["src", "tests"]
 
+# Stated rather than inherited: ruff widens its default rule set between releases,
+# and CI installs the latest ruff, so an unchanged tree could start to fail.
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
