@@ -94,6 +94,12 @@ requirements. Sources are listed in
         by +2.2% (p=3e-15), and a model given the same points plus context does not
         beat the plain conversion. On the small correctly-labelled effort subset the
         points stop working entirely
+- [x] Post-G0, not gate-carrying: [the effort engine](reports/results/postg0_engine.md)
+      (`src/metis_benchmark/engine.py`), a size law plus a GP on the other features,
+      calibrated by normalized jackknife+. Its median never falls as size grows, its 90%
+      band covers 90.7% of 706 later projects at a median p95/p5 of 21.5x, against
+      28.1x for the engine the product served before it, and a quote at its 80th percentile is exceeded 18.7% of
+      the time
 
 ## Looking for a pilot partner
 
@@ -137,7 +143,9 @@ Apache-2.0, research use only), Deep-SE (Choetkiertikul et al. 2019), and
 SiP (Jones & Cullum 2019). The post-G0 Apache corpus is mined from the Apache
 Software Foundation's public issue tracker by `scripts/mine_apache_jira.py`. It also builds on
 Conformalized Quantile Regression (Romano, Patterson, Candès 2019) via the
-MAPIE library. Cite the original sources when reusing the data.
+MAPIE library, on jackknife+ (Barber, Candès, Ramdas, Tibshirani 2021) and on the
+Gaussian process with an explicit basis of Rasmussen and Williams (2006). Cite the
+original sources when reusing the data.
 
 ## License
 Code: [MIT](LICENSE). Datasets: see their respective licenses.
