@@ -8,7 +8,7 @@
 
 [![CI](https://github.com/NaCode-Studios/metis-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/NaCode-Studios/metis-benchmark/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-5C6567?labelColor=14181A)](LICENSE)
-[![Python 3.11–3.13](https://img.shields.io/badge/python-3.11%E2%80%933.13-3776AB?logo=python&logoColor=white&labelColor=14181A)](pyproject.toml)
+[![Python 3.11 to 3.13](https://img.shields.io/badge/python-3.11%20to%203.13-3776AB?logo=python&logoColor=white&labelColor=14181A)](pyproject.toml)
 [![Website](https://img.shields.io/badge/website-nacodestudios.it-5C6567?labelColor=14181A)](https://nacodestudios.it/en/project/metis)
 
 Reproducible backtest of the Metis software effort-estimation engine on open
@@ -75,14 +75,14 @@ requirements. Sources are listed in
 - [x] [Full G0 verdict](reports/results/G0_full_verdict.md): NO-GO on the
       public gate. Both channels proven below 55%; the intervals are honest;
       expert-assist and a proprietary-data pilot are the evidence-based next steps
-- [x] Post-G0, not gate-carrying — **the same question asked of three corpora**:
-      does correcting an estimator's own estimate, from its own history, beat leaving
-      it alone? All three say no.
+- [x] Post-G0, not gate-carrying: the same question asked of three corpora. Does
+      correcting an estimator's own estimate, from its own history, beat leaving it
+      alone? All three say no.
       - [SiP](reports/results/postg0_sip_within_org.md): one company, ten years,
         12,299 estimates. A measured tie at n=4,533 once the exact ties are dropped,
         and a single global recalibration factor is significantly *worse*
         (−0.8% PRED(25), McNemar p=2.6e-05). The expert's headline 41.6% is also 26%
-        logging convention — drop the rows where the actual equals the estimate to
+        logging convention: drop the rows where the actual equals the estimate to
         the digit and it falls to 20.7%
       - [Apache JIRA](reports/results/postg0_apache_jira.md): ~2,100 estimates across
         ~180 independent teams, mined fresh. Here the estimator is heavily biased
@@ -98,8 +98,8 @@ requirements. Sources are listed in
       (`src/metis_benchmark/engine.py`), a size law plus a GP on the other features,
       calibrated by normalized jackknife+. Its median never falls as size grows, its 90%
       band covers 90.7% of 706 later projects at a median p95/p5 of 21.5x, against
-      28.1x for the engine the product served before it, and a quote at its 80th percentile is exceeded 18.7% of
-      the time
+      28.1x for the engine it replaced, and a quote at its 80th percentile is exceeded
+      18.7% of the time
 
 ## Looking for a pilot partner
 
@@ -116,7 +116,7 @@ tasks; [Apache JIRA](reports/results/postg0_apache_jira.md) is ~180 independent 
 [TAWOS](reports/results/postg0_tawos.md) is 28 projects with a story-point scale each.
 In every one of them the estimator that already exists is the one to beat, and none of
 the model classes tried beats it. That is task and issue granularity, not the
-project-level history a pilot would bring — but it is evidence, and it is the reason
+project-level history a pilot would bring. It is still evidence, and it is the reason
 the offer below leads with the calibrated interval rather than with an expected
 accuracy gain.
 
