@@ -106,7 +106,7 @@ requirements. Sources are listed in
 The benchmark's one honest gap is the regime it could not test: a *single
 organization's own delivery history*. Every gate split here was a cross-organization
 cold start on public data, the hardest case, and precisely *not* where an
-estimation tool is deployed. Whether calibrated estimation clears the bar on one
+estimation tool is deployed. Whether calibrated estimation is worth using on one
 team's own consistent history is an open, testable question, and the obvious next
 experiment.
 
@@ -117,20 +117,25 @@ tasks; [Apache JIRA](reports/results/postg0_apache_jira.md) is ~180 independent 
 In every one of them the estimator that already exists is the one to beat, and none of
 the model classes tried beats it. That is task and issue granularity, not the
 project-level history a pilot would bring. It is still evidence, and it is the reason
-the offer below leads with the calibrated interval rather than with an expected
-accuracy gain.
+the offer below is about the risk of a quote and not about a more accurate estimate.
 
-If your organization has that history, we would like to run a pilot.
+If your organization has that history, we would like to run a pilot. It asks one
+question: would quotes made at a risk of 1 in 5 have cost you less than the ones you
+made?
 
-What qualifies: completed projects (or a task backlog) with *recorded actual
-effort* (developer hours or cost), logged consistently by one team. Enough to
-train and validate on a time-ordered split, so realistically some dozens of
-finished projects, or a few hundred logged tasks.
+What qualifies: closed projects that were quoted in hours or days before the work
+began. An Excel or CSV file needs, for each one, the *hours estimated*, the *hours
+worked*, the *day of the quote* and the *day it closed*. Every project closed in the
+period has to be there, including the ones that went badly. At least 80 quotes have to
+be judged, and 120 is much better. Project names and requirement text are not needed.
 
-What we would do: apply the same discipline you can read here (pre-registered
-thresholds, temporal splits, leakage audit, honest feasibility ceiling,
-calibrated intervals) to your data, under NDA, and report straight whether it
-passes on your history. No cherry-picked demo.
+What we would do: under NDA, make every quote again knowing only the projects closed
+before it, then compare what the two sets of quotes would have cost. An hour over
+weighs as much as four hours asked and not worked, which is what a risk of 1 in 5
+means. The rule is written down before your data arrives. There are three outcomes:
+the new quotes would have cost less, the risk holds but the advantage is not shown, or
+the trial did not succeed. The second is the most likely one, and you get the result
+whichever it is.
 
 Reach out: info@nacodestudios.it.
 
